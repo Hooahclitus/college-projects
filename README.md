@@ -2,7 +2,7 @@
 
 Consolidated repository of college projects and SQL coursework:
 
-- `House-Price-Predictor/`
-- `Package-Delivery-Tracker/`
-- `SQL/`
-- `Physics-Problem-Solver/`
+- `house-price-predictor/`
+- `package-delivery-tracker/`
+- `physics-problem-solver/`
+- `sql/`
